@@ -21,6 +21,6 @@ Implement a simple 5 stage RISC-V Non pipelined architecture and test it.
 ### Instruction Memory
 Instruction memory will consist of a ROM BRAM (Read only memory Block RAM), for the time being with a width of 32 bits (instruction size, RISC-V like) and a depth of 4096 instructions. The block memory is defined as a single port ROM, that's because we are only interested in reading the hardcoded RISC-V instructions inside of it. The BRAM will have an enable pin and a synchronous reset pin (will only work when memory is enabled). 
 The IP will have an embedded output register where the Instruction to be decoded is saved before the instruction decode stage.
-The input address is 32 bit wide to ease RISC-V jump instructions.
+The input address is 32 bit wide to ease RISC-V jump instructions. For this time the load_en for the instruction memory will be hard-wired to "1".
 
 
