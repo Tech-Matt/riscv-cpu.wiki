@@ -7,14 +7,13 @@ Implement a simple 5 stage RISC-V Non pipelined architecture and test it.
 
 ## Features to be implemented
 
-- [ ] Instruction Fetch;
 - [ ] Instruction Decode;
 - [ ] Execute Stage;
 - [ ] Memory Access;
 - [ ] Write back;
 
 ## Done
-
+- [x] Instruction Fetch;
 
 ## Technical Details
 
@@ -25,5 +24,8 @@ The input address is 32 bit wide to ease RISC-V jump instructions. For this time
 
 ### Clock
 - Clock is now set at 50 MHz, let's try if it works.
+
+### Instruction Fetch Stage
+![Instruction Fetch drawio](https://github.com/Tech-Matt/riscv-cpu/assets/30274868/4663d6b7-aef0-4cfb-8c2b-65d9366774ee)
 
 
