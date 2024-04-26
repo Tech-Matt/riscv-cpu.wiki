@@ -23,4 +23,7 @@ Instruction memory will consist of a ROM BRAM (Read only memory Block RAM), for 
 The IP will have an embedded output register where the Instruction to be decoded is saved before the instruction decode stage.
 The input address is 32 bit wide to ease RISC-V jump instructions. For this time the load_en for the instruction memory will be hard-wired to "1".
 
+# Clock
+- Clock is now set at 50 MHz, let's try if it works.
+
 
