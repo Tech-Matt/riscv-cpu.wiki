@@ -26,6 +26,15 @@ The input address is 32 bit wide to ease RISC-V jump instructions. For this time
 - Clock is now set at 50 MHz, let's try if it works.
 
 ### Instruction Fetch Stage
-![Instruction Fetch drawio](https://github.com/Tech-Matt/riscv-cpu/assets/30274868/4663d6b7-aef0-4cfb-8c2b-65d9366774ee)
+
+![Instruction Fetch drawio(1)](https://github.com/Tech-Matt/riscv-cpu/assets/30274868/aa43adbf-4fe4-4b28-aea8-78042db105b1)
+
+The entire instruction fetch stage is executed in one clock cycle. Here is the flow of operations:
+
+- If LOAD_EN is active, incoming PC from upper stages is loaded into the PC register (beware, this happens 1 clock cycle before the start of the instruction fetch)
+- Rising edge of the clock arrives
+- BRAM Instruction Memory fetches instruction reading PC if LOAD_EN_MEM is active. A synchronous RST may reset the Instruction Memory
+- In the meantime PC + 4 is computed and saved in NPC (Next Program Counter)
+- BRAM will save Instruction in internal IR (instruction register) before the arrival of the next clock pulse
 
 
