@@ -37,4 +37,6 @@ The entire instruction fetch stage is executed in one clock cycle. Here is the f
 - In the meantime PC + 4 is computed and saved in NPC (Next Program Counter)
 - BRAM will save Instruction in internal IR (instruction register) before the arrival of the next clock pulse
 
+### Instruction Decode
+
 
