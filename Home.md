@@ -27,7 +27,7 @@ The IP will have an embedded output register where the Instruction to be decoded
 The input address is 32 bit wide to ease RISC-V jump instructions. For this time the load_en for the instruction memory will be hard-wired to "1".
 
 ### Register File
-Register File is made of a DRAM (Distributed Memory), with two ports, defined with a width of 32 bits (RISC-V Registers size) and 32 words deep (RISC-V ISA defines 32 registers for the register file).
+Register File is made of a DRAM (Distributed Memory), with two ports, defined with a width of 32 bits (RISC-V Registers size) and 32 words deep (RISC-V ISA defines 32 registers for the register file). For now the **output** is registered.
 
 ### Clock
 - Clock is now set at 50 MHz, let's try if it works.
