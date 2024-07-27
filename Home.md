@@ -46,4 +46,6 @@ The entire instruction fetch stage is executed in one clock cycle. Here is the f
 
 ### Instruction Decode
 
+![instruction_decode](https://github.com/user-attachments/assets/a1c83bd7-6c8f-4327-99b8-abfc24087dcf)
+
 
