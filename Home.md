@@ -32,6 +32,27 @@ Register File is made of a DRAM (Distributed Memory), with two ports, defined wi
 ### Clock
 - Clock is now set at 50 MHz, let's try if it works.
 
+### Implemented Instrucions
+For now I am going to implement a small subset of the RV32I ISA. This is a comprehensive list:
+| Instruction | Decoded? | Implemented in ALU? |
+|-------------|----------|---------------------|
+| ADD         |          |                     |
+| SUB         |          |                     |
+| JAL         |          |                     |
+| BEQ         |          |                     |
+| BNE         |          |                     |
+| BLT         |          |                     |
+| BGE         |          |                     |
+| LW          |          |                     |
+| SW          |          |                     |
+| ADDI        |          |                     |
+| XORI        |          |                     |
+| ORI         |          |                     |
+| ANDI        |          |                     |
+| XOR         |          |                     |
+| OR          |          |                     |
+| AND         |          |                     |
+
 ### Instruction Fetch Stage
 
 ![Instruction Fetch drawio(1)](https://github.com/Tech-Matt/riscv-cpu/assets/30274868/aa43adbf-4fe4-4b28-aea8-78042db105b1)
