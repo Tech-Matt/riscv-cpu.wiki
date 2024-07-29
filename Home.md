@@ -32,12 +32,14 @@ Register File is made of a DRAM (Distributed Memory), with two ports, defined wi
 ### Clock
 - Clock is now set at 50 MHz, let's try if it works.
 
-### Implemented Instrucions
+### Implemented Instructions
 For now I am going to implement a small subset of the RV32I ISA. This is a comprehensive list:
+![image](https://github.com/user-attachments/assets/344f46cc-ff0b-4dea-9e80-2a36d46a272f)
+
 | Instruction | Decoded? | Implemented in ALU? |
 |-------------|----------|---------------------|
-| ADD         |          |                     |
-| SUB         |          |                     |
+| ADD         |    Yes   |                     |
+| SUB         |    Yes   |                     |
 | JAL         |          |                     |
 | BEQ         |          |                     |
 | BNE         |          |                     |
@@ -45,13 +47,13 @@ For now I am going to implement a small subset of the RV32I ISA. This is a compr
 | BGE         |          |                     |
 | LW          |          |                     |
 | SW          |          |                     |
-| ADDI        |          |                     |
-| XORI        |          |                     |
-| ORI         |          |                     |
-| ANDI        |          |                     |
-| XOR         |          |                     |
-| OR          |          |                     |
-| AND         |          |                     |
+| ADDI        |    Yes   |                     |
+| XORI        |    Yes   |                     |
+| ORI         |    Yes   |                     |
+| ANDI        |    Yes   |                     |
+| XOR         |    Yes   |                     |
+| OR          |    Yes   |                     |
+| AND         |    Yes   |                     |
 
 ### Instruction Fetch Stage
 
