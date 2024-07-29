@@ -40,13 +40,13 @@ For now I am going to implement a small subset of the RV32I ISA. This is a compr
 |-------------|----------|---------------------|
 | ADD         |    Yes   |                     |
 | SUB         |    Yes   |                     |
-| JAL         |          |                     |
-| BEQ         |          |                     |
-| BNE         |          |                     |
-| BLT         |          |                     |
-| BGE         |          |                     |
-| LW          |          |                     |
-| SW          |          |                     |
+| JAL         |    Yes   |                     |
+| BEQ         |    Yes   |                     |
+| BNE         |    Yes   |                     |
+| BLT         |    Yes   |                     |
+| BGE         |    Yes   |                     |
+| LW          |    Yes   |                     |
+| SW          |    Yes   |                     |
 | ADDI        |    Yes   |                     |
 | XORI        |    Yes   |                     |
 | ORI         |    Yes   |                     |
