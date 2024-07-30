@@ -73,4 +73,6 @@ The entire instruction fetch stage is executed in one clock cycle. Here is the f
 
 ### Execute Stage
 
+![image](https://github.com/user-attachments/assets/c400e5e9-eff4-45df-82f9-886f382c1264)
+
 
