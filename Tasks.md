@@ -1,5 +1,6 @@
 ## Tasks
-#### Importamt
-
+#### Important
+- [ ] Add registers where they are needed
+- [ ] Consider to Add pipeline
 #### Features to implement
-- [ ] Add signed register and opereations support
+- [ ] Add signed integers and operations support
