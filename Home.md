@@ -67,10 +67,10 @@ The entire instruction fetch stage is executed in one clock cycle. Here is the f
 - In the meantime PC + 4 is computed and saved in NPC (Next Program Counter)
 - BRAM will save Instruction in internal IR (instruction register) before the arrival of the next clock pulse
 
-### Instruction Decode
+### Instruction Decode Stage
 
-![instruction_decode](https://github.com/user-attachments/assets/a1c83bd7-6c8f-4327-99b8-abfc24087dcf)
+![instruction_decode drawio (3)](https://github.com/user-attachments/assets/c2737b53-49cb-4672-8826-79a49b6ac692)
 
-The entity **SPLIT** is responsible for taking in the instruction coming from the instruction memory and splitting it in different subparts, to be analyzed in the Instruction Decode stage.
+### Execute Stage
 
 
