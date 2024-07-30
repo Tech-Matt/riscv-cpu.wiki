@@ -1,5 +1,6 @@
 ## Tasks
 #### Important
+- [ ] Check if instruction fetch is correctly structured
 - [ ] Add registers where they are needed
 - [ ] Solve the mystery behind protected shared variables
 
