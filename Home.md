@@ -9,13 +9,15 @@ Implement a simple 5 stage RISC-V Non pipelined architecture and test it. For no
 
 ## Features to be implemented
 
-- [ ] Instruction Decode;
 - [ ] Execute Stage;
 - [ ] Memory Access;
 - [ ] Write back;
+- [ ] State Machine;
 
 ## Done
 - [x] Instruction Fetch;
+- [x] Instruction Decode;
+
 
 ## Overview
 
