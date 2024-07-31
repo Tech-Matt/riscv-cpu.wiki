@@ -73,7 +73,7 @@ The entire instruction fetch stage is executed in one clock cycle. Here is the f
 
 ### Instruction Decode Stage
 
-![instruction_decode drawio (3)](https://github.com/user-attachments/assets/c2737b53-49cb-4672-8826-79a49b6ac692)
+![image](https://github.com/user-attachments/assets/443186e3-aafc-49e8-b343-46ff2ccb3d1a)
 
 ### Execute Stage
 
