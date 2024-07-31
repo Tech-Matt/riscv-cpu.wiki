@@ -61,7 +61,7 @@ For now I am going to implement a small subset of the RV32I ISA. This is a compr
 
 ### Instruction Fetch Stage
 
-![Instruction Fetch drawio(1)](https://github.com/Tech-Matt/riscv-cpu/assets/30274868/aa43adbf-4fe4-4b28-aea8-78042db105b1)
+![image](https://github.com/user-attachments/assets/2bbd877c-11a3-48e5-b72e-843b41e6349e)
 
 The entire instruction fetch stage is executed in one clock cycle. Here is the flow of operations:
 
@@ -81,5 +81,7 @@ The entire instruction fetch stage is executed in one clock cycle. Here is the f
 
 ### Memory and Write Back Stage
 ![image](https://github.com/user-attachments/assets/eacd144e-27fc-4129-b8ec-fc4e82c3cdfc)
+
+### State Machine 
 
 
