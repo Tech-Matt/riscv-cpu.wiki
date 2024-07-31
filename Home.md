@@ -81,5 +81,7 @@ The entire instruction fetch stage is executed in one clock cycle. Here is the f
 
 ![image](https://github.com/user-attachments/assets/84ad0f9f-7cd6-40b8-9843-60cffdd58f85)
 
+### Memory and Write Back Stage
+![image](https://github.com/user-attachments/assets/eacd144e-27fc-4129-b8ec-fc4e82c3cdfc)
 
 
