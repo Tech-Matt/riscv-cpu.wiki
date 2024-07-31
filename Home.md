@@ -5,7 +5,7 @@ See current [[Tasks]]
 # v0.1.0
 
 ## General Idea
-Implement a simple 5 stage RISC-V Non pipelined architecture and test it. For now let's settle on the RV32I Base ISA. I am going to implement the following instructions for the time being:
+Implement a simple 5 stage RISC-V Non pipelined architecture and test it. For now let's settle on the RV32I Base ISA.
 
 ## Features to be implemented
 - [ ] State Machine;
@@ -42,22 +42,22 @@ For now I am going to implement a small subset of the RV32I ISA. This is a compr
 
 | Instruction | Decoded? | Implemented in ALU? |
 |-------------|----------|---------------------|
-| ADD         |    Yes   |                     |
-| SUB         |    Yes   |                     |
-| JAL         |    Yes   |                     |
-| BEQ         |    Yes   |                     |
-| BNE         |    Yes   |                     |
-| BLT         |    Yes   |                     |
-| BGE         |    Yes   |                     |
-| LW          |    Yes   |                     |
-| SW          |    Yes   |                     |
-| ADDI        |    Yes   |                     |
-| XORI        |    Yes   |                     |
-| ORI         |    Yes   |                     |
-| ANDI        |    Yes   |                     |
-| XOR         |    Yes   |                     |
-| OR          |    Yes   |                     |
-| AND         |    Yes   |                     |
+| ADD         |    Yes   |         Yes         |
+| SUB         |    Yes   |         Yes         |
+| JAL         |    Yes   |         Yes         |
+| BEQ         |    Yes   |         Yes         |
+| BNE         |    Yes   |         Yes         |
+| BLT         |    Yes   |         Yes         |
+| BGE         |    Yes   |         Yes         |
+| LW          |    Yes   |         Yes         |
+| SW          |    Yes   |         Yes         |
+| ADDI        |    Yes   |         Yes         |
+| XORI        |    Yes   |         Yes         |
+| ORI         |    Yes   |         Yes         |
+| ANDI        |    Yes   |         Yes         |
+| XOR         |    Yes   |         Yes         |
+| OR          |    Yes   |         Yes         |
+| AND         |    Yes   |         Yes         |
 
 ### Instruction Fetch Stage
 
