@@ -7,17 +7,15 @@ See current [[Tasks]]
 ## General Idea
 Implement a simple 5 stage RISC-V Non pipelined architecture and test it. For now let's settle on the RV32I Base ISA. I am going to implement the following instructions for the time being:
 
-
-
 ## Features to be implemented
-- [ ] Memory Access;
-- [ ] Write back;
 - [ ] State Machine;
 
 ## Done
 - [x] Instruction Fetch;
 - [x] Instruction Decode;
 - [x] Execute Stage;
+- [x] Memory Access;
+- [x] Write back;
 
 
 ## Overview
