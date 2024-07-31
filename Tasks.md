@@ -1,6 +1,8 @@
 ## Tasks
 #### Important
 - [ ] Check if instruction fetch is correctly structured
+- [ ] Check if all the stages are correct
+- [ ] Write state machine
 - [ ] Add registers where they are needed
 - [ ] Solve the mystery behind protected shared variables
 
