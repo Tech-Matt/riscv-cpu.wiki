@@ -61,7 +61,7 @@ For now I am going to implement a small subset of the RV32I ISA. This is a compr
 
 ### Instruction Fetch Stage
 
-![image](https://github.com/user-attachments/assets/2bbd877c-11a3-48e5-b72e-843b41e6349e)
+![image](https://github.com/user-attachments/assets/8700b4ea-cb5c-4315-8663-80a18aff4140)
 
 The entire instruction fetch stage is executed in one clock cycle. Here is the flow of operations:
 
